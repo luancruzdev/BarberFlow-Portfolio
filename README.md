@@ -4,6 +4,7 @@
 
 Criei o BarberFlow para que um cliente consiga escolher um serviço e reservar um horário pelo celular enquanto o barbeiro atende outra pessoa. Cada loja tem sua própria página, com identidade visual, equipe, catálogo e horários de funcionamento.
 
+![Painel da Barbearia Horizonte com agenda do dia, atendimentos concluídos e distribuição dos serviços](imagens/painel.png)
 
 > As capturas mostram uma instalação de demonstração com clientes, lojas e valores fictícios. Este repositório apresenta o projeto por meio de imagens e documentação.
 
@@ -11,6 +12,9 @@ Criei o BarberFlow para que um cliente consiga escolher um serviço e reservar u
 
 O cliente chega pelo link ou QR Code da barbearia. Ele informa nome e telefone, combina serviços e escolhe o profissional. A página calcula a duração total e consulta os horários no fuso da loja. A reserva é gratuita e dispensa a criação de conta.
 
+| Escolha dos serviços | Dia, profissional e horário |
+|:---:|:---:|
+| <img src="imagens/servicos.png" width="310" alt="Corte e barba selecionados na página móvel"> | <img src="imagens/horarios.png" width="310" alt="Horários disponíveis para um profissional na segunda-feira"> |
 
 No exemplo, corte e barba somam **50 minutos e R$ 75**. Se o horário das 9h for confirmado, o sistema considera também os 10 minutos de intervalo entre atendimentos. Para esse profissional, a próxima reserva pode começar às 10h.
 
@@ -20,6 +24,7 @@ O painel mostra os horários do dia, as reservas dos próximos sete dias e o fat
 
 O responsável configura os serviços, os preços e a jornada de trabalho. Ele também escolhe a foto de capa, o texto de apresentação e as cores da página. O link e o QR Code da loja continuam válidos depois de uma mudança visual.
 
+![Editor de aparência com controles de capa, cores e prévia da página de agendamento](imagens/aparencia.png)
 
 ## Decisões de engenharia
 
